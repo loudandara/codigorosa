@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GuiaTech</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="codpink.icon" type="image/x-icon">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Guia<span>Tech</span></a>
+
+    <button class="hamburger" id="btnMenu" aria-label="Abrir menu" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="menu">
+      <ul>
+        <li>
+          <a href="inicio.html">Início</a>
+        </li>        
+        <li>
+          <a href="historia.html">História</a>
+        </li>
+        <li>
+          <a href="referencias.html">Referências</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo-principal">
+
+    <h1>Guia de Carreira</h1>
+
+    <img src="fotoinicio.jpg " class="imagem-destaque">
+
+    <div class="historia-card">
+    <p>
+      O GuiaTech é um projeto voltado para incentivar e orientar mulheres
+      que desejam ingressar ou crescer na área da Tecnologia da Informação.
+    </p>
+
+    <p>
+      Com foco em estudantes dos primeiros períodos de cursos relacionados
+      à tecnologia, este guia apresenta as principais áreas de atuação do mercado,
+      explicando suas características, possibilidades de carreira e os cursos
+      mais indicados para cada área.
+    </p>
+
+    <p>
+      Além disso, o projeto destaca mulheres que fizeram história na computação
+      e profissionais que se tornaram referências em suas especialidades,
+      servindo como inspiração para as futuras gerações.
+    </p>
+   </div>
+
+  </main>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      const btn = document.getElementById('btnMenu');
+
+      menu.classList.toggle('aberto');
+      btn.classList.toggle('aberto');
+
+      const estaAberto = menu.classList.contains('aberto');
+      btn.setAttribute('aria-expanded', estaAberto);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuiaTech - Início</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="codpink.icon" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Guia<span>Tech</span></a>
+
+        <button class="hamburger" id="btnMenu" aria-label="Abrir menu" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="inicio.html">Início</a></li>
+                
+                <li><a href="historia.html">História</a></li>
+                <li><a href="referencias.html">Referências</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+
+
+        <h2 class="titulo-secao">Conheça as principais áreas da Tecnologia</h2>
+
+        <div class="carreiras">
+
+            <div class="carreira-card">
+                <h3>💻 Desenvolvimento</h3>
+
+                <p>
+                    A área de Desenvolvimento é responsável pela criação de sistemas,
+                    aplicativos, sites e softwares utilizados por empresas e usuários.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Front-end, Back-end, Full Stack, Desenvolvimento Web e Mobile.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Ciência da Computação, Análise e Desenvolvimento de Sistemas,
+                    Sistemas de Informação e Engenharia de Software.
+                </p>
+            </div>
+
+            <div class="carreira-card">
+                <h3>⚙️ DevOps</h3>
+
+                <p>
+                    DevOps integra desenvolvimento e infraestrutura para automatizar
+                    processos e melhorar a entrega de aplicações.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Cloud Computing, Automação, Infraestrutura,
+                    Monitoramento e CI/CD.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Redes de Computadores, Sistemas de Informação,
+                    Ciência da Computação e Engenharia de Software.
+                </p>
+            </div>
+
+            <div class="carreira-card">
+                <h3>🧪 QA (Quality Assurance)</h3>
+
+                <p>
+                    O profissional de QA garante a qualidade dos sistemas por meio
+                    de testes e validações antes da entrega ao usuário final.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Testes Manuais, Testes Automatizados,
+                    Qualidade de Software e Auditoria.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Engenharia de Software, ADS,
+                    Sistemas de Informação e Ciência da Computação.
+                </p>
+            </div>
+
+            <div class="carreira-card">
+                <h3>🤖 Inteligência Artificial</h3>
+
+                <p>
+                    A Inteligência Artificial desenvolve sistemas capazes de aprender,
+                    reconhecer padrões e auxiliar na tomada de decisões.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Machine Learning, IA Generativa,
+                    Visão Computacional e Processamento de Linguagem Natural.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Ciência da Computação, Ciência de Dados,
+                    Engenharia da Computação e Inteligência Artificial.
+                </p>
+            </div>
+
+            <div class="carreira-card">
+                <h3>📊 Dados</h3>
+
+                <p>
+                    A área de Dados transforma informações em conhecimento para
+                    auxiliar empresas na tomada de decisões.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Ciência de Dados, Engenharia de Dados,
+                    Business Intelligence e Análise de Dados.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Ciência de Dados, Estatística,
+                    Sistemas de Informação e Ciência da Computação.
+                </p>
+            </div>
+
+            <div class="carreira-card">
+                <h3>📐 Engenharia de Software</h3>
+
+                <p>
+                    A Engenharia de Software aplica processos e metodologias para
+                    planejar, desenvolver e manter sistemas de forma eficiente.
+                </p>
+
+                <h4>Áreas de atuação</h4>
+                <p>
+                    Arquitetura de Software, Gestão de Projetos,
+                    Requisitos e Desenvolvimento.
+                </p>
+
+                <h4>Principais cursos</h4>
+                <p>
+                    Engenharia de Software, Ciência da Computação,
+                    Sistemas de Informação e Engenharia da Computação.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            const btn = document.getElementById('btnMenu');
+
+            menu.classList.toggle('aberto');
+            btn.classList.toggle('aberto');
+
+            const estaAberto = menu.classList.contains('aberto');
+            btn.setAttribute('aria-expanded', estaAberto);
+        }
+    </script>
+
+</body>
+</html>

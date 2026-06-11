@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referências - GuiaTech</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="codpink.icon" type="image/x-icon">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">Guia<span>Tech</span></a>
+
+    <button class="hamburger" id="btnMenu" aria-label="Abrir menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="projeto.html">Projeto</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="referencias.html">Referências</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="conteudo-principal">
+
+    <h1>Referências e Inspirações</h1>
+
+    <p class="introducao">
+        Conheça mulheres que compartilham conhecimento na tecnologia e comunidades
+        que incentivam a participação feminina na área. Elas produzem conteúdos,
+        mentorias, eventos e iniciativas que ajudam estudantes e profissionais
+        a desenvolverem suas carreiras.
+    </p>
+
+    <h2 class="titulo-secao">Influenciadoras de Tecnologia</h2>
+
+    <section class="referencias-grid">
+
+        <div class="referencia-card">
+            <h3>Camila Martins</h3>
+            <p><strong>@punkdevops</strong></p>
+            <p>Especialista em DevOps e divulgação de tecnologia.</p>
+
+            <a href="https://www.linkedin.com/in/camilla-martins-603344115/?skipRedirect=true"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Nicole Pessoa</h3>
+            <p><strong>@pivetadev</strong></p>
+            <p>Atua na área de Dados e produção de conteúdo.</p>
+
+            <a href="https://br.linkedin.com/in/nicole-pessoa"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Letícia Moreira</h3>
+            <p><strong>@lelemaine</strong></p>
+            <p>Referência na área de QA e qualidade de software.</p>
+
+            <a href="https://www.linkedin.com/in/lelemaine/"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Letícia Santos</h3>
+            <p><strong>@leledeveloper</strong></p>
+            <p>Atua na área de Engenharia de Software.</p>
+
+            <a href="https://www.linkedin.com/in/leticiafaleia/"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Veronyka Gimenes</h3>
+            <p><strong>@codnaobinario</strong></p>
+            <p>Produz conteúdo sobre Inteligência Artificial e tecnologia.</p>
+
+            <a href="https://www.linkedin.com/in/travahacker/"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Giulia Bordignon</h3>
+            <p><strong>@spacecoding</strong></p>
+            <p>Criadora de conteúdo voltado para programação e carreira em tecnologia.</p>
+
+            <a href="https://www.linkedin.com/in/spacecoding/"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Eneri D'Angelis</h3>
+            <p><strong>@imtechgirl</strong></p>
+            <p>Profissional da área de Engenharia de Software.</p>
+
+            <a href="https://www.linkedin.com/in/eneri-d-angelis/"
+               target="_blank">
+               LinkedIn
+            </a>
+        </div>
+
+    </section>
+
+    <h2 class="titulo-secao">Comunidades Femininas em Tecnologia</h2>
+
+    <section class="referencias-grid">
+
+        <div class="referencia-card">
+            <h3>Brazilians in Tech</h3>
+            <p>@braziliansintech</p>
+            <p>Comunidade que conecta brasileiras atuando no mercado de tecnologia.</p>
+        </div>
+
+        <div class="referencia-card">
+            <h3>WoMakersCode</h3>
+            <p>@womakerscodebr</p>
+            <p>Maior comunidade de mulheres em tecnologia da América Latina.</p>
+        </div>
+
+        <div class="referencia-card">
+            <h3>PrograMaria</h3>
+            <p>@programaria</p>
+            <p>Iniciativa voltada para aumentar a participação feminina na tecnologia.</p>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Somos Tech</h3>
+            <p>@somos_tech</p>
+            <p>Comunidade de apoio e crescimento profissional para mulheres na área.</p>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Reprograma</h3>
+            <p>@reprogramabr</p>
+            <p>Projeto que capacita mulheres para ingressarem no mercado de tecnologia.</p>
+        </div>
+
+        <div class="referencia-card">
+            <h3>Mulheres em Dados</h3>
+            <p>@mulheresemdados</p>
+            <p>Comunidade focada em Ciência de Dados, Analytics e IA.</p>
+        </div>
+
+    </section>
+
+</main>
+
+<script>
+function toggleMenu() {
+    const menu = document.getElementById('menu');
+    const btn = document.getElementById('btnMenu');
+
+    menu.classList.toggle('aberto');
+    btn.classList.toggle('aberto');
+
+    const estaAberto = menu.classList.contains('aberto');
+    btn.setAttribute('aria-expanded', estaAberto);
+}
+</script>
+
+</body>
+</html>
